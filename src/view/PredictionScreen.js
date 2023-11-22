@@ -4,12 +4,13 @@ import {
   Text,
   View
 } from 'react-native';
+import HomeLayout from '../layout/HomeLayout';
 
-const PredictionScreen = () => {
+const PredictionScreen = ({ navigation }) => {
   return (
-    <View>
+    <HomeLayout navigation={navigation} currentTab='Prediction'>
       <Text>Prediction screen</Text>
-    </View>
+    </HomeLayout>
   );
 }
 
